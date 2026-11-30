@@ -10,10 +10,10 @@ metadata:
 spec:
   tls:
   - hosts:
-    - easyshop.184.198.170.153.nip.io
+    - easyshop.letsdeployit.in
     secretName: easyshop-tls-secret  # Cert-Manager will manage this
   rules:
-  - host: easyshop.letsdeployit.com
+  - host: easyshop.letsdeployit.in
     http:
       paths:
       - path: /
