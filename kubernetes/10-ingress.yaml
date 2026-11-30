@@ -13,7 +13,7 @@ spec:
     - easyshop.184.198.170.153.nip.io
     secretName: easyshop-tls-secret  # Cert-Manager will manage this
   rules:
-  - host: easyshop.184.198.170.153.nip.io
+  - host: easyshop.letsdeployit.com
     http:
       paths:
       - path: /
